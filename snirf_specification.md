@@ -1048,7 +1048,7 @@ This variable specifies the offset of the file time origin relative to absolute
 + 501-600: Raw - Speckle Contrast Optical Spectroscopy (SCOS)
    - 501 - Intensity mean
    - 502 - Intensity variance
-   - 503 - corrected speckle contrast
+   - 503 - Corrected speckle contrast
 
 + 99999:  Processed
 
